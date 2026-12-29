@@ -24,7 +24,7 @@ const prompts=[
 
 export default function App(){
   const [messages,setMessages]=useState<Message[]>([
-    {id:0,role:"assistant",text:"Hello! I’m your banking data analyst. Ask me a question about onboarding, branches, customers, or transactions."}
+    {id:0,role:"assistant",text:"Hello Sana! I’m your banking data analyst. Ask me a question about onboarding, branches, customers, or transactions."}
   ]);
   const [question,setQuestion]=useState("");
   const [loading,setLoading]=useState(false);
@@ -73,7 +73,7 @@ export default function App(){
         <button className="new-chat" onClick={()=>setMessages([{id:0,role:"assistant",text:"Hello! Ask me a business question about the banking data."}])}>+ New chat</button>
         <div className="sidebar-label">DATA SOURCES</div>
         <div className="source"><Database size={15}/><div><strong>Banking database</strong><span>4 tables connected</span></div></div>
-        <div className="profile"><div className="avatar">JD</div><div><strong>Jordan Davis</strong><span>Data Analyst</span></div></div>
+        <div className="profile"><div className="avatar">SK</div><div><strong>Sana Khan</strong><span>Data Analyst</span></div></div>
       </aside>
       <main>
         <header><div><span className="status-dot"/> Banking Analytics <b>Live</b></div></header>
